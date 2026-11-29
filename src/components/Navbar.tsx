@@ -3,6 +3,7 @@ import { Menu, X, ArrowUpRight } from 'lucide-react';
 import { STUDIO_INFO } from '../data/studioData';
 
 const NAV_LINKS = [
+  { label: 'About Me', href: '#about' },
   { label: 'Layanan', href: '#divisions' },
   { label: 'Target Bisnis', href: '#target-bisnis' },
   { label: 'Strategi', href: '#strategi' },

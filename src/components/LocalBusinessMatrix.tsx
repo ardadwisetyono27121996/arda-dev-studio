@@ -49,15 +49,11 @@ export default function LocalBusinessMatrix({
           </div>
 
           <p className='max-w-xl text-sm leading-relaxed text-neutral-600 sm:text-base lg:text-sm'>
-            Fokus awal menyasar bisnis di{' '}
-            <strong className='font-semibold text-neutral-900'>
-              {STUDIO_INFO.marketStrategy.primaryArea}
-            </strong>
-            , lalu memperluas jangkauan ke{' '}
-            <strong className='font-semibold text-neutral-900'>
-              {STUDIO_INFO.marketStrategy.expansionArea}
-            </strong>
-            . Setiap baris menargetkan satu masalah dan satu solusi utama.
+            Setiap divisi dirancang untuk menjawab kebutuhan yang
+            <strong className='font-semibold text-neutral-900'> berbeda</strong>
+            , sehingga Anda bisa langsung memilih
+            <strong className='font-semibold text-neutral-900'> Solusi </strong>
+            yang paling pas tanpa bingung istilah teknis.
           </p>
         </div>
 

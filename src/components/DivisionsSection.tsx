@@ -14,7 +14,7 @@ export default function DivisionsSection({
     <section
       id='divisions'
       aria-labelledby='divisions-heading'
-      className='border-b border-neutral-900/15 bg-[#F7F6F2] py-16 sm:py-20'
+      className='scroll-mt-20 border-b border-neutral-900/15 bg-[#F7F6F2] py-16 sm:py-20'
     >
       <div className='mx-auto max-w-6xl px-4 sm:px-6'>
         {/* Section Header */}
@@ -31,9 +31,9 @@ export default function DivisionsSection({
             </h2>
           </div>
           <p className='max-w-md text-sm leading-relaxed text-neutral-600'>
-            Layanan dikelompokkan ke dalam empat divisi agar jelas dan
-            terarah—namun setiap penawaran difokuskan pada satu solusi spesifik
-            sesuai kebutuhan bisnis Anda.
+            Setiap divisi dirancang untuk menjawab kebutuhan yang berbeda,
+            sehingga Anda bisa langsung memilih solusi yang paling pas tanpa
+            bingung istilah teknis.
           </p>
         </div>
 

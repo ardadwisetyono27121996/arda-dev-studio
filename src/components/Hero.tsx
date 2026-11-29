@@ -3,7 +3,7 @@ import { STUDIO_INFO, SERVICE_DIVISIONS } from '../data/studioData';
 
 export default function Hero() {
   return (
-    <section className='border-b border-neutral-900/15 bg-[#F7F6F2]'>
+    <section className='scroll-mt-20 border-b border-neutral-900/15 bg-[#F7F6F2]'>
       <div className='mx-auto grid max-w-6xl grid-cols-1 gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:items-end lg:py-20'>
         {/* Main Editorial Column */}
         <div className='lg:col-span-8'>
@@ -59,17 +59,15 @@ export default function Hero() {
             <div className='flex items-start gap-3'>
               <MapPin className='mt-0.5 h-4 w-4 shrink-0 text-[#D94E1F]' />
               <div>
-                <p className='font-semibold text-neutral-950'>
-                  Jangkauan Wilayah
-                </p>
+                <p className='font-semibold text-neutral-950'>Trenggalek</p>
                 <p className='mt-0.5 text-neutral-600'>
-                  Fokus awal di{' '}
+                  Melayani bisnis lokal di{' '}
                   <strong className='font-medium text-neutral-900'>
                     {STUDIO_INFO.marketStrategy.primaryArea}
                   </strong>
-                  , lalu bertahap ke{' '}
+                  , dengan komunikasi yang mudah serta{' '}
                   <strong className='font-medium text-neutral-900'>
-                    {STUDIO_INFO.marketStrategy.expansionArea}
+                    fleksibel
                   </strong>
                   .
                 </p>
@@ -80,10 +78,11 @@ export default function Hero() {
               <Target className='mt-0.5 h-4 w-4 shrink-0 text-[#D94E1F]' />
               <div>
                 <p className='font-semibold text-neutral-950'>
-                  Aturan 1 Konten = 1 Solusi
+                  Solusi Sesuai Kebutuhan
                 </p>
                 <p className='mt-0.5 text-neutral-600'>
-                  {STUDIO_INFO.marketStrategy.rule}
+                  Setiap proyek difokuskan pada satu kebutuhan utama agar
+                  pengerjaan rapi, tepat sasaran, dan mudah digunakan.
                 </p>
               </div>
             </div>
