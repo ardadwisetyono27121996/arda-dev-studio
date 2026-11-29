@@ -3,7 +3,6 @@ import { ArrowRight, ArrowUpRight, Filter } from 'lucide-react';
 import {
   LOCAL_BUSINESS_TARGETS,
   SERVICE_DIVISIONS,
-  STUDIO_INFO,
   type LocalBusinessTarget,
 } from '../data/studioData';
 
